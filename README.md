@@ -1,0 +1,1 @@
+Reads a gzipped clipboard history log, sorts embedded TOML table sections alphabetically, respects a -q quiet flag, and writes an NDJSON stream.
